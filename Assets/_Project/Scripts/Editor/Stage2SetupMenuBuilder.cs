@@ -52,7 +52,7 @@ namespace SlimeSwing.Editor
             Button addCoinsBtn = CreateButton(coinsBox.transform, "AddCoinsBtn", "+", new Color(0.15f, 0.78f, 0.35f),
                 new Vector2(1f, 0.5f), new Vector2(1f, 0.5f), new Vector2(1f, 0.5f), new Vector2(-8f, 0f), new Vector2(54f, 54f));
 
-            Button settingsBtn = CreateButton(topBar.transform, "SettingsBtn", "SET", new Color(0.28f, 0.32f, 0.42f),
+            Button settingsBtn = CreateButton(topBar.transform, "SettingsBtn", "||", new Color(0.28f, 0.32f, 0.42f),
                 new Vector2(1f, 0.5f), new Vector2(1f, 0.5f), new Vector2(1f, 0.5f), new Vector2(-30f, 0f), new Vector2(110f, 70f));
 
             // === 2. CENTER TABS ===

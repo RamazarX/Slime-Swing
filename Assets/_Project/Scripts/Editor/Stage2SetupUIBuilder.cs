@@ -86,33 +86,34 @@ namespace SlimeSwing.Editor
             );
 
             Button shdBtn = CreateButton(hudPanel.transform, "BtnShield", "SHD 2", new Color(0.15f, 0.72f, 0.35f, 0.9f),
-                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-240f, -30f), new Vector2(120f, 60f));
+                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-170f, -30f), new Vector2(150f, 85f));
             Button tngBtn = CreateButton(hudPanel.transform, "BtnTongue", "TNG 2", new Color(0.85f, 0.2f, 0.3f, 0.9f),
-                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-375f, -30f), new Vector2(120f, 60f));
+                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-335f, -30f), new Vector2(150f, 85f));
             Button grvBtn = CreateButton(hudPanel.transform, "BtnGravity", "GRV 2", new Color(0.25f, 0.45f, 0.85f, 0.9f),
-                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-510f, -30f), new Vector2(120f, 60f));
+                new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-500f, -30f), new Vector2(150f, 85f));
 
             // Мобильные кнопки управления
             CreateHoldButton(
                 hudPanel.transform, "BtnLeft", "<", MobileAction.Left,
                 new Color(0.15f, 0.18f, 0.25f, 0.75f),
                 new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(0f, 0f),
-                new Vector2(50f, 50f), new Vector2(150f, 150f)
+                new Vector2(130f, 45f), new Vector2(210f, 210f)
             );
 
             CreateHoldButton(
                 hudPanel.transform, "BtnRight", ">", MobileAction.Right,
                 new Color(0.15f, 0.18f, 0.25f, 0.75f),
                 new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(0f, 0f),
-                new Vector2(230f, 50f), new Vector2(150f, 150f)
+                new Vector2(370f, 45f), new Vector2(210f, 210f)
             );
 
             GameObject hookBtnObj = CreateHoldButton(
                 hudPanel.transform, "BtnGrapple", "HOOK", MobileAction.Grapple,
                 new Color(0.15f, 0.75f, 0.35f, 0.8f),
                 new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(1f, 0f),
-                new Vector2(-50f, 50f), new Vector2(180f, 180f)
+                new Vector2(-120f, 45f), new Vector2(250f, 250f)
             );
+
             AddLoc(hookBtnObj, "HOOK");
 
             hudPanel.SetActive(false);
@@ -152,12 +153,6 @@ namespace SlimeSwing.Editor
 
             // 4. Game Over Panel
             GameObject gameOverPanel = CreateFullStretchPanel(canvasTransform, "GameOverPanel", new Color(0.12f, 0f, 0.02f, 0.82f));
-
-            Button saveCoinsBtn = CreateButton(gameOverPanel.transform, "SaveStreakCoinsBtn", "Save Streak (100)",
-                new Color(0.95f, 0.65f, 0.12f),
-                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(160f, -155f), new Vector2(290f, 65f));
-
 
             TextMeshProUGUI gameOverTitle = CreateText(
                 gameOverPanel.transform, "GameOverTitle", "GAME OVER", 76, new Color(1f, 0.25f, 0.3f),
@@ -302,7 +297,7 @@ namespace SlimeSwing.Editor
             uiManager.SetStreakText(streakText);
             uiManager.SetCoinsText(coinsText);
             uiManager.SetLevelProgressUI(fillImg, lvlProgText);
-            uiManager.SetSaveStreakUI(savePanel, saveTimerTxt, saveAdBtn, saveCoinsBtn, saveSkipBtn);
+            uiManager.SetSaveStreakUI(savePanel, saveTimerTxt, saveAdBtn, saveStreakCoinsBtn, saveSkipBtn);
             uiManager.SetBoosterUI(
                 shdBtn, shdBtn.GetComponentInChildren<TextMeshProUGUI>(),
                 tngBtn, tngBtn.GetComponentInChildren<TextMeshProUGUI>(),
